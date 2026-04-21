@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(xxd C:/Users/rchar/OneDrive/Documentos/GitHub/ProceduralFortress/src/ServerScriptService/CheckpointManager.luau)",
+      "Bash(python3 -c ' *)",
+      "Bash(pandoc \"C:/Users/rchar/OneDrive/Documentos/GitHub/ProceduralFortress/Procedural_Fortress_Documento_Tecnico_Tareas.docx\" -o - --to plain)",
+      "Bash(xargs grep *)"
+    ]
+  }
+}
